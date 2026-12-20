@@ -1,6 +1,6 @@
 # k-etl-catalog
 
-K0756 · 数据目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0756 · 数据目录 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 ETL 数据目录元数据描述器，按数据源编号查询已激活数据源的 Schema 版本与列数，拒绝停用或未知源。
 
@@ -11,7 +11,7 @@ ETL 数据目录元数据描述器，按数据源编号查询已激活数据源�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import etl_catalog;`：
 
 ```sh
-k add kense-labs/k-etl-catalog --version "^0.1.0"
+k add kense-labs/k-etl-catalog --version "^0.1.1"
 k lock
 k audit
 ```
