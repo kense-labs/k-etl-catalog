@@ -1,0 +1,8 @@
+{
+  "scope": "ETL 数据目录元数据描述器，按数据源编号查询已激活数据源的 Schema 版本与列数，拒绝停用或未知源。",
+  "domain": "数据源编号 0..4 与激活状态组合共 24 组目录查询。",
+  "mutant": [
+    "        if cat.ids[i] == src_id && cat.active[i] {",
+    "        if cat.ids[i] == src_id {"
+  ]
+}
