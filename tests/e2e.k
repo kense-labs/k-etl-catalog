@@ -12,5 +12,8 @@ fn main() {
     let inact = etl_catalog::describe_source(cat, 20);
     assert(!inact.ok && inact.rc == 2);
     assert(etl_catalog::catalog_diagnostic(inact.rc) == "source not found or inactive");
+    // edge coverage
+    let inv = etl_catalog::describe_source(cat, 0);
+    assert(!inv.ok && inv.rc == 1 && etl_catalog::catalog_diagnostic(inv.rc) == "invalid source id");
     print("E2E OK");
 }
