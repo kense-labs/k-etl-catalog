@@ -1,4 +1,4 @@
-namespace core;
+namespace etl_catalog_core;
 
 import std;
 

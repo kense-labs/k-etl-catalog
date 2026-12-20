@@ -1,7 +1,7 @@
 namespace etl_catalog;
 
 import std;
-import .internal.core;
+import .internal.etl_catalog_core;
 
 struct DataCatalog {
     count:      i64     = 0,
@@ -25,7 +25,7 @@ fn catalog_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn describe_source(cat: DataCatalog&, src_id: i64) -> SourceDesc {
-    if !core::valid_source_id(src_id) {
+    if !etl_catalog_core::valid_source_id(src_id) {
         return SourceDesc { ok: false, rc: 1, schema_ver: 0, cols: 0 };
     }
     for i in 0..cat.count {
