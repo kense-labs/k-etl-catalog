@@ -2,6 +2,6 @@ namespace etl_catalog_core;
 
 import std;
 
-fn valid_source_id(id: i64) -> bool {
+inline fn valid_source_id(id: i64) -> bool {
     return id > 0;
 }

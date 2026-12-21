@@ -30,7 +30,7 @@ fn describe_source(cat: DataCatalog&, src_id: i64) -> SourceDesc {
     }
     for i in 0..cat.count {
         if cat.ids[i] == src_id && cat.active[i] {
-            return SourceDesc { ok: true, rc: 0, schema_ver: cat.schema_ver[i], cols: cat.cols[i] };
+            return SourceDesc { ok: true, rc: 0, schema_ver: cat.schema_ver[(i) & 7], cols: cat.cols[(i) & 7] };
         }
     }
     return SourceDesc { ok: false, rc: 2, schema_ver: 0, cols: 0 };
